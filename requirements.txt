@@ -1,0 +1,9 @@
+numpy
+pillow
+tqdm
+pyyaml
+torch
+diffusers
+transformers
+accelerate
+safetensors

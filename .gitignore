@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# Generated data
+outputs/
+
+# HF / torch cache
+hf_cache/
+.cache/
+
+# macOS
+.DS_Store

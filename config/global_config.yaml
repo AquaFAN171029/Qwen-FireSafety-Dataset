@@ -1,0 +1,26 @@
+canvas:
+  width: 512
+  height: 512
+  background_color: [0, 0, 0]   # 黑底
+  box_border_width: 6
+
+bbox_sampling:
+  allow_overlap: False
+  max_iou: 0.05
+  max_tries: 80
+  margin: 10
+
+qwen:
+  model: "Qwen/Qwen-Image-Edit-2509"
+  dtype: "bfloat16"
+  cpu_offload: true
+  guidance_scale: 1.0
+  true_cfg_scale: 4.0
+  num_inference_steps: 8
+  base_seed: 100
+
+output:
+  image_format: "jpg"
+  quality: 95
+  save_previews: true
+  save_labels: true

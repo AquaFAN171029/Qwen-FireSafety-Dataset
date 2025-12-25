@@ -1,0 +1,5 @@
+fire_alarm_bell
+fire_extinguisher
+fire_hydrant
+safety_exit_sign
+smoke_detector
